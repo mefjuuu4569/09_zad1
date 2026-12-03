@@ -1,6 +1,7 @@
 
 package com.example.a09_1_nawigacjaapp;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
@@ -37,7 +38,8 @@ public class MainActivity extends AppCompatActivity {
             Toast.makeText(this, "Wyczyść", Toast.LENGTH_SHORT).show();
             return true;
         } else if (id == R.id.action_about) {
-            Toast.makeText(this, "O aplikacji", Toast.LENGTH_SHORT).show();
+            Intent intent = new Intent(MainActivity.this, AboutActivity.class);
+            startActivity(intent);
             return true;
         }
 
